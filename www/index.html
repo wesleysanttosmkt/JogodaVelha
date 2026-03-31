@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Jogo da Velha Fractal 9x9</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <h1>⚡ JOGO DA VELHA FRACTAL ⚡</h1>
+        
+        <div id="status-panel">
+            <div id="turn-indicator"></div>
+            <div id="forced-info"></div>
+        </div>
+
+        <div id="board"></div>
+
+        <div id="controls">
+            <button id="restart-btn">🔄 REINICIAR</button>
+            <span id="move-counter">Jogadas: 0</span>
+        </div>
+
+        <div id="history-panel">
+            <h3>📜 Histórico</h3>
+            <div id="history-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+<script src="script.js"></script>

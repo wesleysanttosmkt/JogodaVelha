@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JogoFractal</string>
+    <string name="title_activity_main">JogoFractal</string>
+    <string name="package_name">com.godo.app</string>
+    <string name="custom_url_scheme">com.godo.app</string>
+</resources>
